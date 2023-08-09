@@ -20,6 +20,7 @@ Detailed install instructions for the latest vnStat release for several distribu
 Other alternatives:
 
 - [Docker](https://github.com/vergoh/vnstat-docker)
+- [Snap](https://snapcraft.io/vnstat)
 
 ## Usage documentation
 
