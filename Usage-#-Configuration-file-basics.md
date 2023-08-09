@@ -1,4 +1,4 @@
-This page aims to describe the relevant options of the configuration file for the current vnStat release. See the [vnstat.conf](http://humdi.net/vnstat/man/vnstat.conf.html) man page for a description of every available configuration option.
+This page aims to describe the relevant options of the configuration file for the current vnStat release. See the [vnstat.conf](https://humdi.net/vnstat/man/vnstat.conf.html) man page for a description of every available configuration option.
 
 In the configuration file, any line starting with `#` or `;` are considered as inactive. In general, `#` is used for comments and `;` is used for configuration options having the initially default setting visible.
 

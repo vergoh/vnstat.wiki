@@ -27,10 +27,10 @@ Other alternatives:
 
 Latest release:
 
-- [vnstat](http://humdi.net/vnstat/man/vnstat.html) - main command
-- [vnstatd](http://humdi.net/vnstat/man/vnstatd.html) - daemon process
-- [vnstati](http://humdi.net/vnstat/man/vnstati.html) - image output
-- [vnstat.conf](http://humdi.net/vnstat/man/vnstat.conf.html) - configuration file
+- [vnstat](https://humdi.net/vnstat/man/vnstat.html) - main command
+- [vnstatd](https://humdi.net/vnstat/man/vnstatd.html) - daemon process
+- [vnstati](https://humdi.net/vnstat/man/vnstati.html) - image output
+- [vnstat.conf](https://humdi.net/vnstat/man/vnstat.conf.html) - configuration file
 
 Man pages for older releases can be found from [https://humdi.net/vnstat/man/](https://humdi.net/vnstat/man/).
 

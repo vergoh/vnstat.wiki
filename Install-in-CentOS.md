@@ -41,7 +41,7 @@ Get the latest release and extract it
 
 ```text
 cd /usr/src
-wget http://humdi.net/vnstat/vnstat-2.10.tar.gz
+wget https://humdi.net/vnstat/vnstat-2.10.tar.gz
 tar zxvf vnstat-2.10.tar.gz
 ```
 
@@ -98,7 +98,7 @@ Get the latest release and extract it
 
 ```text
 cd /usr/src
-wget http://humdi.net/vnstat/vnstat-2.10.tar.gz
+wget https://humdi.net/vnstat/vnstat-2.10.tar.gz
 tar zxvf vnstat-2.10.tar.gz
 ```
 
