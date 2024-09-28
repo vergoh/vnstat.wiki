@@ -73,12 +73,14 @@ which should reply "1". A reply of "0" indicates that the process has failed to 
 Open a terminal and gain root permissions
 
 ```text
-su -```
+su -
+```
 
 Verify that root has been gained
 
 ```text
-whoami```
+whoami
+```
 
 which should reply "root".
 
