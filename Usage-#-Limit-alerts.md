@@ -95,7 +95,7 @@ The table contains information of so far used data (926.73 MiB / 18.1%) and the 
 
 ### Daily traffic report
 
-With the following criterias and assumptions:
+With the following criteria and assumptions:
 
 - Used interface is `eth0`
 - There's a total (rx + tx) monthly quota of 500 GiB
