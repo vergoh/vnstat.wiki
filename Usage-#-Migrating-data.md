@@ -1,6 +1,6 @@
-## Merging data from one database to another
+## Migrating or merging data from one database to another
 
-Usage scenario: Database in destination already contains data that is wanted to be kept instead of being overwritten by source data.
+**Usage scenario:** Database in destination already contains data that is wanted to be kept instead of being overwritten by source data.
 
 Starting from version 2.13, vnStat supports merging data from one database to another while also allowing the interface to be renamed on the fly if needed. If the interface doesn't exist in the destination database then a copy operation will be performed. If the interface exists in the destination database then an additive merge operation will instead be performed. These operations can be started using the `--merge` parameter of the `vnstat` command. See `vnstat --merge help` or the man page for up to date documentation of the available options.
 
