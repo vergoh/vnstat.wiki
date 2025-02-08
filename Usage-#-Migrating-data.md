@@ -1,3 +1,9 @@
+## Merging data from one database to another
+
+Usage scenario: Database in destination already contains data that is wanted to be kept instead of being overwritten by source data.
+
+Starting from version 2.13, vnStat supports merging data from one database to another while also allowing the interface to be renamed on the fly if needed. If the interface doesn't exist in the destination database then a copy operation will be performed. If the interface exists in the destination database then an additive merge operation will instead be performed. These operations can be started using the `--merge` parameter of the `vnstat` command. See `vnstat --merge help` or the man page for up to date documentation of the available options.
+
 ## Migrating data from one host to another or keeping the data when doing operating system upgrades or reinstalls
 
 For all vnStat 2.x versions, all data stored by vnStat exists in the single database file `vnstat.db` that can found in the `DatabaseDir` directory (`/var/lib/vnstat` by default). The file is a regular SQLite database file and is cross-platform compatible as a result (for more details, see "Stable Cross-Platform Database File" section in [Distinctive Features of SQLite](https://sqlite.org/different.html)):
