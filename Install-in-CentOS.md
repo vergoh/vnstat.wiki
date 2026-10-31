@@ -41,14 +41,14 @@ Get the latest release and extract it
 
 ```text
 cd /usr/src
-wget https://humdi.net/vnstat/vnstat-2.13.tar.gz
-tar zxvf vnstat-2.13.tar.gz
+wget https://humdi.net/vnstat/vnstat-2.14.tar.gz
+tar zxvf vnstat-2.14.tar.gz
 ```
 
 Compile and install the binaries
 
 ```text
-cd vnstat-2.13
+cd vnstat-2.14
 ./configure --prefix=/usr --sysconfdir=/etc && make && make install
 ```
 
@@ -100,14 +100,14 @@ Get the latest release and extract it
 
 ```text
 cd /usr/src
-wget https://humdi.net/vnstat/vnstat-2.13.tar.gz
-tar zxvf vnstat-2.13.tar.gz
+wget https://humdi.net/vnstat/vnstat-2.14.tar.gz
+tar zxvf vnstat-2.14.tar.gz
 ```
 
 Compile and install the binaries
 
 ```text
-cd vnstat-2.13
+cd vnstat-2.14
 ./configure --prefix=/usr --sysconfdir=/etc && make && make install
 ```
 
